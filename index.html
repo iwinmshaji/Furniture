@@ -17,6 +17,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
         rel="stylesheet">
+    <!-- aos animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
@@ -85,7 +87,8 @@
         <!-- image content -->
 
 
-        <div class="heroImage">
+        <div data-aos="fade-left" data-aos-anchor="#example-anchor" data-aos-offset="500" data-aos-duration="500"
+            class="heroImage">
             <img id="furnitureImage" src="images/Stylish Living Space with Leather Armchair.png" alt="hero image">
 
         </div>
@@ -119,7 +122,8 @@
                 <!-- img-->
 
 
-                <img class="cardImg" src="images/Elegant Upholstered Chairs.png" alt="product image">
+                <img data-aos="fade-up" data-aos-anchor-placement="top-bottom" class="cardImg"
+                    src="images/Elegant Upholstered Chairs.png" alt="product image">
 
 
                 <!-- product name -->
@@ -150,7 +154,8 @@
                 <!-- img-->
 
 
-                <img class="cardImg" src="images/Futuristic Furniture Set.png" alt="product image">
+                <img data-aos="fade-up" data-aos-anchor-placement="top-bottom" class="cardImg"
+                    src="images/Futuristic Furniture Set.png" alt="product image">
 
 
                 <!-- product name -->
@@ -176,7 +181,8 @@
                 <!-- img-->
 
 
-                <img class="cardImg" src="images/Modern Lounge Set.png" alt="product image">
+                <img data-aos="fade-up" data-aos-anchor-placement="top-bottom" class="cardImg"
+                    src="images/Modern Lounge Set.png" alt="product image">
 
 
                 <!-- product name -->
@@ -220,41 +226,41 @@
             Quaerat sequi quia aliquam quibusdam eaque iure iusto distinctio nobis, veniam neque hic velit numquam earum
             exercitationem fugiat minima aspernatur.</p>
 
-            <button class="heroButton aboutButton">Lets Talk</button>
+        <button class="heroButton aboutButton">Lets Talk</button>
 
     </section>
 
 
-<!-- footer  -->
+    <!-- footer  -->
 
     <section id="Contact" class="contact">
-                     <div class="contactText">
-                        <h3 class="contactHead">Contatct Us</h3>
-                        <h4 class="contactPh">9946964752</h4>
-                        <p class="ContatctMail">info@gmail.com</p>
-                     </div>
+        <div class="contactText">
+            <h3 class="contactHead">Contatct Us</h3>
+            <h4 class="contactPh">9946964752</h4>
+            <p class="ContatctMail">info@gmail.com</p>
+        </div>
 
-                     <div class="sociaIicons">
-                        <a class="smlink" href="" target="_blank"><i class="fa-solid fa-phone-flip"></i></a>
-                        <a class="smlink href="" target="_blank"><i class="fa-brands fa-twitter"></i></a>
-                        <a class="smlink href="" target="_blank"><i class="fa-solid fa-circle-info"></i></a>
-                     </div>
+        <div class="sociaIicons">
+            <a class="smlink" href="" target="_blank"><i class="fa-solid fa-phone-flip"></i></a>
+            <a class="smlink href="" target=" _blank"><i class="fa-brands fa-twitter"></i></a>
+            <a class="smlink href="" target=" _blank"><i class="fa-solid fa-circle-info"></i></a>
+        </div>
 
 
-           
-           
 
-                      <div class="sucscribe">
-                        <h3 class="suscribeHead">Join our mail lists</h3>
-                        <div class="box">
-                            <input type="text" placeholder="Email" class="subInput">
-                            <button class="heroButton subButton">suscribe</button>
-                        </div>
-                      </div>
-              
-            
-            
-           
+
+
+        <div class="sucscribe">
+            <h3 class="suscribeHead">Join our mail lists</h3>
+            <div class="box">
+                <input type="text" placeholder="Email" class="subInput">
+                <button class="heroButton subButton">suscribe</button>
+            </div>
+        </div>
+
+
+
+
 
 
     </section>
@@ -263,11 +269,11 @@
 
 
 
-     <!-- footer  -->
+    <!-- footer  -->
 
-            <footer class="footer">
-                <p> &copy;may 2026 desinged by ims</p>
-            </footer>
+    <footer  class="footer">
+        <p> &copy;may 2026 desinged by ims</p>
+    </footer>
 
 
 
@@ -289,5 +295,15 @@
 
 
 </body>
+
+<!-- aos animations  -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+    AOS.init();
+</script>
+
+
 
 </html>
